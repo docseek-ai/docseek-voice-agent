@@ -1,0 +1,30 @@
+{
+  "disclaimer": "DEMO MOCK ONLY. Not a real patient. Not a medical device. Not a diagnosis.",
+  "report_id": "MOCK-HR-0001",
+  "generated_at": "2026-08-15",
+  "patient": {
+    "display_name": "Alex Demo",
+    "date_of_birth": "1990-01-15",
+    "mrn": "MOCK-0001"
+  },
+  "visit": {
+    "date": "2026-08-01",
+    "provider": "Dr. Sarah Johnson",
+    "clinic": "Sterling Family Medicine",
+    "reason": "Annual wellness visit"
+  },
+  "vitals": {
+    "blood_pressure": "118/76 mmHg",
+    "heart_rate": "68 bpm",
+    "temperature": "98.4 F",
+    "weight": "162 lb"
+  },
+  "labs": [
+    {"name": "A1C", "value": "5.4%", "flag": "normal"},
+    {"name": "LDL cholesterol", "value": "98 mg/dL", "flag": "normal"},
+    {"name": "Vitamin D", "value": "28 ng/mL", "flag": "low"}
+  ],
+  "medications": ["Vitamin D 2000 IU daily"],
+  "allergies": ["None known"],
+  "summary": "Annual wellness visit. Vitals and A1C look good. Vitamin D is a bit low; continue the supplement and recheck at the next visit."
+}

@@ -2,6 +2,17 @@
 
 A realtime AI voice agent for medical offices that handles appointment scheduling, patient intake, and front desk inquiries.
 
+## POC: mock health report (draft)
+
+Thin demo add-on — **not productized**, mock data only, **not a medical device / not a diagnosis**.
+
+1. `uv sync --extra dev`
+2. `uv run python src/agent.py console`
+3. Say: **“Can you pull up my health report?”**
+4. Agent calls `get_health_report`, reads fixture **Alex Demo / MOCK-HR-0001**, and always speaks the disclaimer (demo data, not a medical device, not a diagnosis).
+
+Never invent labs. No real PHI. Live voice (`dev` / local LiveKit) still works if API keys exist; console is the primary walk.
+
 ## Features
 
 - **Appointment Scheduling**: Books appointments with available providers
@@ -95,11 +106,13 @@ Runs the agent as a service ready to accept incoming calls.
 ```
 docseek-voice-agent/
 ├── src/
-│   ├── agent.py                  # Main agent entry point
+│   ├── agent.py                  # Main agent entry point (+ mock health-report tool)
 │   └── docseek_voice_agent/
 │       ├── __init__.py
 │       ├── config.py             # Configuration management
 │       ├── clinic_logic.py        # Medical-specific logic
+│       ├── health_report.py       # Mock health-report fixture helpers (POC)
+│       ├── fixtures/             # sample_health_report.json (MOCK-HR-0001)
 │       ├── database.py           # SQLAlchemy models
 │       └── api.py                # REST API endpoints (optional)
 ├── tests/                        # Unit and integration tests
